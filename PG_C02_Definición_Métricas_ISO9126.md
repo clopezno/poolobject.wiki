@@ -46,15 +46,15 @@
 | Fuente de medición | Interfaz de la herramienta o especificaciones técnicas. |
 
 
-| Nombre medida 5      | 						  |
+| Número de características |  Definición |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Determinar cuántas dimensiones de calidad del software analiza la herramienta (por ejemplo: Reliability, Security, Maintainability). |
+| Método de aplicación | Revisión de la documentación y del panel de resultados de la herramienta |
+| Medición fórmula     | Conteo total de características de calidad evaluadas |
+| Interpretación       | Cuantas más características evalúe la herramienta, más completo será el análisis de calidad del código. |
+| Tipo escala          | Nominal |
+| Tipo medida          | Directa |
+| Fuente de medición   | Documentación oficial o panel de métricas de la herramienta |
 
 
 | Nombre medida 6      | 						  |
