@@ -17,7 +17,7 @@
 | Método de aplicación | Revisión de conectores y plugins disponibles. |
 | Medición fórmula | Variable binaria (Sí/No) por plataforma. |
 | Interpretación | Su presencia permite automatizar el ciclo de vida del código. |
-| Tipo escala | Nominal. |
+| Tipo escala | Binaria. |
 | Tipo medida | Directa. |
 | Fuente de medición | Panel de integraciones o manual de usuario. |
 
@@ -41,7 +41,7 @@
 | Método de aplicación | Conteo de indicadores en el tablero de resultados. |
 | Medición fórmula | Sumatoria de métricas individuales disponibles. |
 | Interpretación | Un número mayor implica una auditoría de código más completa. |
-| Tipo escala | Nominal. |
+| Tipo escala | Absoluta. |
 | Tipo medida | Directa. |
 | Fuente de medición | Interfaz de la herramienta o especificaciones técnicas. |
 
