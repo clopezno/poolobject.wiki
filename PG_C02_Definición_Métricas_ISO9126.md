@@ -57,16 +57,6 @@
 | Fuente de medición   | Interfaz de configuración o documentación oficial de la herramienta |
 
 
-| Configuración de reglas o heurísticas de calidad | 						  |
-|----------------------|--------------------------|
-| Propósito            |  |
-| Método de aplicación |  |
-| Medición fórmula     |  |
-| Interpretación       |  |
-| Tipo escala          |  |
-| Tipo medida          |  |
-| Fuente de medición   |  |
-
 | Exportación de resultados | Definición |
 |----------------------|--------------------------|
 | Propósito            | Verificar si los resultados del análisis pueden exportarse para su uso en informes o integración con otras herramientas. |
