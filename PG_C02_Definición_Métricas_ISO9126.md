@@ -105,4 +105,4 @@
 | Interpretación       | Permite conocer restricciones, derechos de uso y obligaciones legales asociadas. |
 | Tipo escala          | Categórica |
 | Tipo medida          | Directa |
-| Fuente de medición   | Archivo LICENSE, documentación legal o repositorio del proyecto. |
+| Fuente de medición   | Archivo LICENSE, documentación legal o repositorio del proyecto.  |
